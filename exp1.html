@@ -1,0 +1,371 @@
+<!-- Experiment no1(A): Write a program for html basic elements -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WEB COMPUTING</title>
+</head>
+<body>
+    <h1>web computing html</h1>
+    <p>web page</p>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+    </form>
+    <br>
+    <table border="2" width="30%">
+        <tr>
+            <th>Company</th>
+            <th>Contact</th>
+            <th>Country</th>
+</tr>
+        <tr>
+            <td>FutureCoders</td>
+            <td>Swamiya Valluvar</td>
+            <td>Germany</td> 
+ </tr>
+        <tr>
+            <td>Commercial Bonenzar</td>
+            <td>Chaitrali Waikar</td>
+            <td>India</td>
+ </tr>
+    </table>
+    <br><br>
+    <a href="/home/computer/Desktop/csp.jpeg">Open Report</a>
+</body>
+</html>
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(B): Write a program for header, footer, article -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Article Example</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Blog</h1>
+    </header>
+    <article>
+        <h2>How to Make Delicious Pancakes</h2>
+        <p>If you're a pancake lover, you'll enjoy this easy recipe for making fluffy and delicious pancakes.</p>
+        <h3>Ingredients:</h3>
+        <ul>
+            <li>1 cup all-purpose flour</li>
+            <li>2 tablespoons sugar</li>
+            <li>1 teaspoon baking powder</li>
+            <li>1/2 teaspoon baking soda</li>
+            <li>1/4 teaspoon salt</li>
+            <li>1 cup buttermilk</li>
+            <li>1 large egg</li>
+        </ul>
+        <h3>Instructions:</h3>
+        <ol>
+            <li>In a large mixing bowl, whisk together the flour, sugar, baking powder, baking soda, and salt.</li>
+            <li>In a separate bowl, whisk together the buttermilk, egg, and melted butter.</li>
+            <li>Add the wet ingredients to the dry ingredients and stir until just combined.</li>
+            <li>Heat a non-stick skillet or griddle over medium heat and lightly grease with butter or oil.</li>
+            <li>Pour 1/4 cup of the pancake batter onto the skillet for each pancake.</li>
+        <li>Cook until bubbles form on the surface and the edges look set, then flip and cook the other side until golden brown.</li>
+            <li>Serve warm with your favorite toppings such as maple syrup, fresh berries, or whipped cream.</li>
+        </ol>
+    </article>
+    <footer>
+        <p>Published on July 20, 2025 by Foodie weeeeeeeeee</p>
+    </footer>
+</body>
+</html>
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(C): Write a program for tables and using rowspan and colspan -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Tables Experiment</title>
+</head>
+<body>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <caption>Product Categories and Prices</caption>
+        <tr>
+            <th rowspan="2">ID</th>
+            <th colspan="2">Price Details</th>
+        </tr>
+        <tr>
+            <th>Brand</th>
+            <th>Amount</th>
+        </tr>
+        <tr>
+            <td rowspan="3">Legend Series</td>
+            <td>Brand A</td>
+            <td>$500</td>
+        </tr>
+        <tr>
+            <td>Brand B</td>
+            <td>$500</td>
+        </tr>
+        <tr>
+            <td>Brand C</td>
+            <td>$500</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Player Series</td>
+            <td>Brand X</td>
+            <td>$500</td>
+        </tr>
+        <tr>
+            <td>Brand Y</td>
+            <td>$500</td>
+        </tr>
+        <tr>
+            <td>Brand Z</td>
+            <td>$500</td>
+        </tr>
+    </table>
+</body>
+</html>
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(D): Write a program for html listed elements -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML List Elements</title>
+</head>
+<body>
+    <h1>HTML List Elements</h1>
+    <h2>Unordered List (Bullet Points)</h2>
+    <ul>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ul>
+    <h2>Ordered List (Numbered List)</h2>
+    <ol>
+        <li>First item</li>
+        <li>Second item</li> 
+        <li>Third item</li>
+    </ol>
+    <h2>Definition List (Description List)</h2>
+    <dl>
+        <dt>First Term</dt>
+        <dd>Description for first term</dd>
+        <dt>Second Term</dt>
+        <dd>Description for second term</dd>
+    </dl>
+</body>
+</html>
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(E): Write a program for html from elements -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Form Elements</title>
+</head>
+<body>
+    <h2>HTML Form Elements</h2>
+    <form action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <label>Languages:</label>
+        <input type="checkbox" id="english" name="languages" value="english">
+        <label for="english">English</label>
+        <input type="checkbox" id="spanish" name="languages" value="spanish">
+        <label for="spanish">Spanish</label><br>
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="usa">USA</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+            <option value="australia">Australia</option>
+        </select><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" cols="30" required></textarea> <br>
+        <label>Marital Status:</label>
+        <input type="radio" id="single" name="status" value="single" checked>
+        <label for="single">Single</label>
+        <input type="radio" id="married" name="status" value="married">
+        <label for="married">Married</label><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(F): Write a program for html using horizontal frames -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Frames</title>
+</head>
+<frameset rows="30%,50%,20%">
+    <frame name="top" src="1.html">
+    <frame name="main" src="2.html">
+    <frame name="bottom" src="3.html">   
+    <noframes>
+        <body>
+            Your browser does not support frames.
+        </body>
+    </noframes>
+</frameset>
+</html>
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(F): Write a program for html using vertical frames -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Frames - Vertical</title>
+</head>
+<frameset cols="30%,30%,40%">
+    <frame name="left" src="1.html">
+    <frame name="center" src="2.html">
+    <frame name="right" src="3.html">  
+    <noframes>
+        <body>
+            Your browser does not support frames.
+        </body>
+    </noframes>
+</frameset>
+</html>
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(H1): -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+    <meta charset="UTF-8">  </head>
+<body bgcolor="pink">
+    <a href="1.html" target="main_page">Form tutorial</a>
+    <br /><br />
+    <a href="2.html" target="main_page">Table tutorial</a>
+    <br /><br />
+    <a href="3.html" target="main_page">List tutorial</a>
+</body>  </html>
+Experiment no1(H2):
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Content Page</title> </head>
+<body bgcolor="#b5dcb3">
+    <h3>This is the main page and content from any link will be displayed here.</h3>
+    <p>So now click any link and see the result.</p>
+</body> </html>
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(I1): -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Player Demo</title>
+</head> <body>
+    <h1>HTML5 Video Example</h1>
+    <video width="640" height="360" controls autoplay muted>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        <source src="https://www.w3schools.com/html/mov_bbb.webm" type="video/webm">
+        Your browser does not support the video tag.   </video>
+    <p>This video demonstrates HTML5 video playback with multiple format support.</p>
+</body>  </html>
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(J1): -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Element Example</title>
+</head>   <body>     <h1>The Audio Element</h1>
+    <p>Click on the play button to play a sound:</p>  
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        <source src="audio.ogg" type="audio/ogg">
+        Your browser does not support the HTML5 audio element.   </audio>  </body>   </html>
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(J2): -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Capitals</title>
+    <style>
+        .city {
+            background-color: #f0f0f0;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="city">
+        <h2>London</h2>
+        <p>London is the capital of England.</p>
+    </div>
+    <div class="city">
+        <h2>Paris</h2>
+        <p>Paris is the capital of France.</p>
+    </div>
+    <div class="city">
+        <h2>Tokyo</h2>
+        <p>Tokyo is the capital of Japan.</p>
+    </div>
+</body>
+</html>
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+<!-- Experiment no1(J3): -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+</head>
+<body>
+    <h1>My Important Heading</h1>
+    <p>This is <span style="color:red">red text</span> in a paragraph.</p>
+</body>
+</html>
